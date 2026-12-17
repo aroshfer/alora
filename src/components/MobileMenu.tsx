@@ -17,8 +17,8 @@ export default function MobileMenu({ open, onClose, openCat, setOpenCat }: Mobil
       <div className="backdrop" onClick={onClose} />
       <div className="mobile-panel">
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 20 }}>
-          <Link to="/" className="logo" style={{ fontSize: 24 }} onClick={onClose}>
-            AL<em>O</em>RA
+          <Link to="/" className="logo" onClick={onClose} aria-label="Rio Furniture home">
+            <span className="wordmark">Rio<small>FURNITURE</small></span>
           </Link>
           <button onClick={onClose} aria-label="Close menu">
             <X size={22} />
@@ -28,10 +28,7 @@ export default function MobileMenu({ open, onClose, openCat, setOpenCat }: Mobil
           <div className="mobile-cat" key={c.id}>
             <div onClick={() => setOpenCat(openCat === c.id ? null : c.id)}>
               {c.name}
-              <ChevronDown
-                size={16}
-                style={{ transform: openCat === c.id ? "rotate(180deg)" : "none", transition: "transform .15s" }}
-              />
+              <ChevronDown size={16} style={{ transform: openCat === c.id ? "rotate(180deg)" : "none" }} />
             </div>
             {openCat === c.id && (
               <div className="sub-list">
@@ -44,11 +41,6 @@ export default function MobileMenu({ open, onClose, openCat, setOpenCat }: Mobil
             )}
           </div>
         ))}
-        <div className="mobile-cat">
-          <Link to="/journal" onClick={onClose} style={{ fontWeight: 600, fontSize: 15 }}>
-            Journal
-          </Link>
-        </div>
       </div>
     </div>
   );

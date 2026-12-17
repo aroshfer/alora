@@ -1,25 +1,40 @@
 import {
-  Flower2, Droplet, Wind, Leaf, Sparkles, FlaskConical, ShieldCheck, Baby,
+  Sofa, BedDouble, UtensilsCrossed, Briefcase, TreePine, Archive, Lamp, Baby, Scissors, Flame, Wine, CookingPot, Package,
 } from "lucide-react";
 import type { Category } from "../types";
+import catalog from "./catalog.json";
 
-export const CATEGORIES: Category[] = [
-  { id: "face", name: "Face Care", icon: Flower2, sub: ["Acne Care", "Brightening", "Anti-Aging", "Dark Spot Care", "Sensitive Skin"] },
-  { id: "skin", name: "Skin Care", icon: Droplet, sub: ["Cleansers", "Toners", "Serums", "Moisturizers", "Sunscreens"] },
-  { id: "hair", name: "Hair Care", icon: Wind, sub: ["Shampoo", "Conditioner", "Hair Oils", "Hair Serums", "Dandruff Care"] },
-  { id: "body", name: "Body Care", icon: Leaf, sub: ["Body Lotion", "Body Wash", "Body Scrub", "Hand Cream", "Deodorants"] },
-  { id: "perfume", name: "Perfumes", icon: Sparkles, sub: ["Women's", "Men's", "Body Mist", "Gift Sets"] },
-  { id: "vitamins", name: "Vitamins", icon: FlaskConical, sub: ["Collagen", "Vitamin C", "Multivitamins", "Wellness"] },
-  { id: "men", name: "Men's Care", icon: ShieldCheck, sub: ["Face Wash", "Moisturizer", "Beard Care", "Fragrance"] },
-  { id: "baby", name: "Baby Care", icon: Baby, sub: ["Baby Wash", "Baby Lotion", "Kids Skin Care"] },
+const ICONS: Record<string, Category["icon"]> = {
+  living: Sofa, bedroom: BedDouble, kitchen: CookingPot, dining: UtensilsCrossed, office: Briefcase,
+  outdoor: TreePine, storage: Archive, decor: Lamp, salon: Scissors, pooja: Flame, bar: Wine, kids: Baby,
+};
+
+export type RawCategory = { id: string; name: string; sub: string[] };
+
+export const toCategories = (items: RawCategory[]): Category[] =>
+  items.map((c) => ({ ...c, icon: ICONS[c.id] ?? Package }));
+
+export const CATEGORIES: Category[] = toCategories(catalog.categories);
+
+const img = (id: number) => `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=1000&h=750&fit=crop`;
+
+export const CATEGORY_GALLERY: Record<string, string[]> = {
+  office: [img(5824534), img(7195522)],
+  salon: [img(8218487), img(7518700)],
+};
+
+export const STYLES: string[] = [
+  "Modern",
+  "Classic",
+  "Contemporary",
+  "Minimalist",
+  "Traditional",
+  "Rustic",
 ];
 
-export const CONCERNS: string[] = [
-  "Acne", "Dry Skin", "Sensitive Skin", "Uneven Tone",
-  "Anti-Aging", "Pigmentation", "Oily Skin", "Dark Spots",
-];
-
-export const INGREDIENTS: string[] = [
-  "Niacinamide", "Centella Asiatica", "Marine Collagen", "Hyaluronic Acid",
-  "Vitamin C", "Azelaic Acid", "Ceramides", "Zinc PCA",
+export const MATERIALS: string[] = [
+  "Solid Teak",
+  "Solid Mahogany",
+  "Premium Hardwood",
+  "Handcrafted Wood",
 ];

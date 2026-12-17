@@ -66,7 +66,7 @@ export default function Login() {
         </form>
 
         <p className="form-footer">
-          New to Alora? <Link to="/signup">Create an account</Link>
+          New to Rio? <Link to="/signup">Create an account</Link>
         </p>
       </div>
     </div>

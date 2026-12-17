@@ -43,8 +43,6 @@ router.post("/signup", async (req, res) => {
     passwordHash,
     fullName: fullName.trim(),
     phone: typeof phone === "string" ? phone.trim() : "",
-    addresses: [],
-    paymentMethods: [],
     createdAt: new Date().toISOString(),
   };
 

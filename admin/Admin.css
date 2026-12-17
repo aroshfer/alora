@@ -1,0 +1,11 @@
+.admin { padding-block:32px 80px; }
+.admin h2 { margin:36px 0 12px; font-size:24px; }
+.admin-bar { display:flex; align-items:center; gap:16px; }
+.admin-bar h1 { margin-right:auto; }
+.admin input, .admin select, .admin textarea { width:100%; min-width:0; padding:9px 10px; border:1px solid var(--line); background:var(--surface); color:var(--ink); font:inherit; font-size:13px; }
+.admin-search { display:block; margin-top:12px; }
+.admin-row { display:grid; gap:8px; padding:10px 0; border-bottom:1px solid var(--line); }
+.cats { grid-template-columns:1fr 2fr auto; }
+.items { grid-template-columns:2fr 1fr 1fr 2fr auto; }
+.items textarea { grid-column:1/-1; resize:vertical; }
+@media (max-width:720px) { .cats, .items { grid-template-columns:1fr; } }

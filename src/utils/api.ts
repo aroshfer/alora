@@ -14,7 +14,7 @@ async function request<T>(path: string, options: RequestInit = {}): Promise<T> {
     credentials: "include", // send/receive the httpOnly session cookie
     headers: {
       "Content-Type": "application/json",
-      "X-Requested-With": "AloraClient", // required by the backend's CSRF check
+      "X-Requested-With": "RioClient", // required by the backend's CSRF check
       ...options.headers,
     },
   });

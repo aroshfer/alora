@@ -6,7 +6,6 @@ import cookieParser from "cookie-parser";
 
 import authRoutes from "./routes/auth.js";
 import profileRoutes from "./routes/profile.js";
-import ordersRoutes from "./routes/checkout.js";
 
 if (!process.env.JWT_SECRET || process.env.JWT_SECRET === "replace-this-with-a-long-random-string") {
   console.error(
@@ -36,7 +35,7 @@ app.use(cookieParser());
 // so requests without it are rejected for anything that isn't a plain GET.
 app.use((req, res, next) => {
   if (req.method === "GET" || req.method === "HEAD" || req.method === "OPTIONS") return next();
-  if (req.get("X-Requested-With") !== "AloraClient") {
+  if (req.get("X-Requested-With") !== "rioClient") {
     return res.status(403).json({ error: "Request rejected." });
   }
   next();
@@ -45,7 +44,6 @@ app.use((req, res, next) => {
 app.get("/api/health", (_req, res) => res.json({ ok: true }));
 app.use("/api/auth", authRoutes);
 app.use("/api/profile", profileRoutes);
-app.use("/api/orders", ordersRoutes);
 
 app.use((req, res) => res.status(404).json({ error: "Not found." }));
 
@@ -56,5 +54,5 @@ app.use((err, _req, res, _next) => {
 });
 
 app.listen(PORT, () => {
-  console.log(`Alora API listening on http://localhost:${PORT}`);
+  console.log(`rio API listening on http://localhost:${PORT}`);
 });

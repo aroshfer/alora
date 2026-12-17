@@ -1,0 +1,685 @@
+{
+  "categories": [
+    {
+      "id": "living",
+      "name": "Living Room",
+      "sub": [
+        "Sofas",
+        "Coffee Tables",
+        "TV Units",
+        "Armchairs",
+        "Bookshelves"
+      ]
+    },
+    {
+      "id": "bedroom",
+      "name": "Bedroom",
+      "sub": [
+        "Beds",
+        "Wardrobes",
+        "Dressers",
+        "Nightstands",
+        "Mattresses"
+      ]
+    },
+    {
+      "id": "kitchen",
+      "name": "Kitchen",
+      "sub": [
+        "Kitchen Cabinets",
+        "Kitchen Islands",
+        "Pantry Cupboards"
+      ]
+    },
+    {
+      "id": "dining",
+      "name": "Dining",
+      "sub": [
+        "Dining Tables",
+        "Dining Chairs",
+        "Bar Stools",
+        "Sideboards"
+      ]
+    },
+    {
+      "id": "office",
+      "name": "Home Office",
+      "sub": [
+        "Office Desks",
+        "Office Chairs",
+        "Bookcases",
+        "Filing Cabinets"
+      ]
+    },
+    {
+      "id": "outdoor",
+      "name": "Outdoor",
+      "sub": [
+        "Patio Sets",
+        "Garden Chairs",
+        "Sun Loungers",
+        "Outdoor Sofas"
+      ]
+    },
+    {
+      "id": "storage",
+      "name": "Storage",
+      "sub": [
+        "Wardrobes",
+        "Shelving Units",
+        "Cabinets",
+        "Shoe Racks"
+      ]
+    },
+    {
+      "id": "decor",
+      "name": "Decor & Lighting",
+      "sub": [
+        "Mirrors",
+        "Side Tables",
+        "Wall Shelves",
+        "Trays"
+      ]
+    },
+    {
+      "id": "salon",
+      "name": "Salon Furniture",
+      "sub": [
+        "Styling Chairs",
+        "Dressing Tables",
+        "Cupboards",
+        "Tables",
+        "Beds"
+      ]
+    },
+    {
+      "id": "pooja",
+      "name": "Pooja Cupboards",
+      "sub": [
+        "Pooja Cupboards",
+        "Custom Sizes & Finishes"
+      ]
+    },
+    {
+      "id": "bar",
+      "name": "Wine & Bar Units",
+      "sub": [
+        "Wine Cabinets",
+        "Bar Shelving",
+        "Bar Stools",
+        "Custom Sizes & Finishes"
+      ]
+    },
+    {
+      "id": "kids",
+      "name": "Kids Furniture",
+      "sub": [
+        "Kids Beds",
+        "Study Desks",
+        "Toy Storage"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Executive Mahogany Office Desk",
+      "cat": "office",
+      "tag": "bestseller",
+      "image": "https://images.pexels.com/photos/1957477/pexels-photo-1957477.jpeg?auto=compress&cs=tinysrgb&w=1000&h=750&fit=crop"
+    },
+    {
+      "id": 2,
+      "name": "Ergonomic Mesh Office Chair",
+      "cat": "office",
+      "tag": "bestseller",
+      "image": "https://images.pexels.com/photos/13047847/pexels-photo-13047847.jpeg?auto=compress&cs=tinysrgb&w=1000&h=750&fit=crop"
+    },
+    {
+      "id": 3,
+      "name": "Hydraulic Salon Styling Chair",
+      "cat": "salon",
+      "tag": "new",
+      "image": "https://images.pexels.com/photos/2262802/pexels-photo-2262802.jpeg?auto=compress&cs=tinysrgb&w=1000&h=750&fit=crop"
+    },
+    {
+      "id": 4,
+      "name": "Salon Dressing Table with Mirror",
+      "cat": "salon",
+      "tag": null,
+      "image": "https://images.pexels.com/photos/8888147/pexels-photo-8888147.jpeg?auto=compress&cs=tinysrgb&w=1000&h=750&fit=crop"
+    },
+    {
+      "id": 5,
+      "name": "Salon Storage Cupboard",
+      "cat": "salon",
+      "tag": null,
+      "image": "https://images.pexels.com/photos/9572372/pexels-photo-9572372.jpeg?auto=compress&cs=tinysrgb&w=1000&h=750&fit=crop"
+    },
+    {
+      "id": 6,
+      "name": "Salon Reception Table",
+      "cat": "salon",
+      "tag": null,
+      "image": "https://images.pexels.com/photos/18943248/pexels-photo-18943248.jpeg?auto=compress&cs=tinysrgb&w=1000&h=750&fit=crop"
+    },
+    {
+      "id": 7,
+      "name": "Salon Facial Bed",
+      "cat": "salon",
+      "tag": "bestseller",
+      "image": "https://images.pexels.com/photos/6628473/pexels-photo-6628473.jpeg?auto=compress&cs=tinysrgb&w=1000&h=750&fit=crop"
+    },
+    {
+      "id": 8,
+      "name": "Custom Pooja Cupboard",
+      "cat": "pooja",
+      "tag": "custom",
+      "description": "Every pooja cupboard is custom-built in solid teak or mahogany to fit your space, with traditional carved detailing and shelving arranged around your deities and daily worship items. Share your room size and preferred style on WhatsApp and our workshop will quote a custom build."
+    },
+    {
+      "id": 9,
+      "name": "Custom Wine Cabinet",
+      "cat": "bar",
+      "tag": "custom",
+      "image": "https://images.pexels.com/photos/32551644/pexels-photo-32551644.jpeg?auto=compress&cs=tinysrgb&w=1000&h=750&fit=crop",
+      "description": "A custom-built teak or mahogany wine cabinet sized and shelved to your collection, from a compact bottle rack to a full bar unit with glass storage. Tell us your space and bottle count on WhatsApp for a custom quote."
+    },
+    {
+      "id": 100,
+      "name": "Carved Wood Room Divider",
+      "cat": "living",
+      "tag": "new",
+      "image": "/images/products/living/room-divider.jpg",
+      "description": "A hand-carved teak partition screen that splits an open-plan space while still letting light and sightlines through its geometric cut-outs."
+    },
+    {
+      "id": 101,
+      "name": "Crescent Floating TV Console",
+      "cat": "living",
+      "tag": "new",
+      "image": "/images/products/living/crescent-tv-console.jpg",
+      "description": "A crescent-moon media unit with backlit display niches, wall-mounted to keep the floor clear beneath your television."
+    },
+    {
+      "id": 102,
+      "name": "Curved Console Table with Mirror",
+      "cat": "living",
+      "tag": null,
+      "image": "/images/products/living/curved-console-table.jpg",
+      "description": "A sculptural entryway console on a curved teak base, paired here with a round mirror for a welcoming hallway set-up."
+    },
+    {
+      "id": 103,
+      "name": "Infinity Loop Coffee Table",
+      "cat": "living",
+      "tag": "bestseller",
+      "image": "/images/products/living/infinity-coffee-table.jpg",
+      "description": "A sculptural coffee table with a continuous infinity-loop base, hand-shaped from solid mahogany and finished with a rich walnut stain."
+    },
+    {
+      "id": 104,
+      "name": "Oval Coffee Table with Drawer",
+      "cat": "living",
+      "tag": null,
+      "image": "/images/products/living/oval-coffee-table-drawer.jpg",
+      "description": "An oval coffee table in solid teak with a hidden drawer for remotes and coasters, sized for a sectional sofa."
+    },
+    {
+      "id": 105,
+      "name": "Glass-Top X-Base Coffee Table",
+      "cat": "living",
+      "tag": null,
+      "image": "/images/products/living/glass-top-coffee-table.jpg",
+      "description": "A crossed X-base coffee table in solid teak topped with tempered glass, showing off the joinery underneath."
+    },
+    {
+      "id": 106,
+      "name": "Round Nesting Coffee Tables",
+      "cat": "living",
+      "tag": null,
+      "image": "/images/products/living/round-nesting-tables.jpg",
+      "description": "A pair of round teak coffee tables on sculpted tripod legs that nest together or split apart as you need."
+    },
+    {
+      "id": 107,
+      "name": "Ornate Glass Display Cabinet",
+      "cat": "living",
+      "tag": "bestseller",
+      "image": "/images/products/living/ornate-display-cabinet.jpg",
+      "description": "A large glass-front display cabinet with hand-carved detailing and interior lighting, built to showcase china and glassware."
+    },
+    {
+      "id": 108,
+      "name": "Classic China Display Cabinet",
+      "cat": "living",
+      "tag": null,
+      "image": "/images/products/living/china-cabinet.jpg",
+      "description": "A glass-door display cabinet in warm teak with adjustable interior shelving for china, glassware and keepsakes."
+    },
+    {
+      "id": 109,
+      "name": "Compact Curio Cabinet",
+      "cat": "living",
+      "tag": null,
+      "image": "/images/products/living/compact-curio-cabinet.jpg",
+      "description": "A space-saving glass-front curio cabinet with two drawers below, sized for apartments and smaller living rooms."
+    },
+    {
+      "id": 110,
+      "name": "Tall Glass-Door Bookcase",
+      "cat": "living",
+      "tag": null,
+      "image": "/images/products/living/tall-glass-bookcase.jpg",
+      "description": "A tall glazed bookcase with three sliding glass doors, built to protect books and display pieces from dust."
+    },
+    {
+      "id": 111,
+      "name": "Modern Ladder Bookshelf",
+      "cat": "living",
+      "tag": null,
+      "image": "/images/products/living/ladder-bookshelf.jpg",
+      "description": "An asymmetric open-and-closed shelving tower in light oak-finish wood, with a lower cabinet for closed storage."
+    },
+    {
+      "id": 112,
+      "name": "Zigzag Wall Shelf",
+      "cat": "living",
+      "tag": "new",
+      "image": "/images/products/living/zigzag-wall-shelf.jpg",
+      "description": "A sculptural zigzag wall shelf in solid wood, built as a talking-point display piece for books and decor."
+    },
+    {
+      "id": 113,
+      "name": "Corner Sectional Sofa",
+      "cat": "living",
+      "tag": "bestseller",
+      "image": "/images/products/living/corner-sectional-sofa.jpg",
+      "description": "A carved-frame corner sectional upholstered in soft grey, sized for a large living room seating area."
+    },
+    {
+      "id": 114,
+      "name": "Wood-Frame Bench Sofa",
+      "cat": "living",
+      "tag": null,
+      "image": "/images/products/living/wood-frame-bench-sofa.jpg",
+      "description": "A long bench-style sofa with a solid wood frame and box cushions, built for wide living rooms and lounges."
+    },
+    {
+      "id": 115,
+      "name": "Tufted Victorian Sofa",
+      "cat": "living",
+      "tag": null,
+      "image": "/images/products/living/tufted-victorian-sofa.jpg",
+      "description": "A button-tufted sofa on a carved mahogany frame with turned legs, in a classic colonial style."
+    },
+    {
+      "id": 116,
+      "name": "Victorian Carved Armchair",
+      "cat": "living",
+      "tag": null,
+      "image": "/images/products/living/victorian-armchair.jpg",
+      "description": "A carved armchair with dark wood trim and a cream cushioned seat and back, in a classic colonial silhouette."
+    },
+    {
+      "id": 117,
+      "name": "Carved Wing Armchair",
+      "cat": "living",
+      "tag": null,
+      "image": "/images/products/living/carved-wing-armchair.jpg",
+      "description": "A wing-back armchair with a fretwork-carved back panel and cream upholstery, built on a solid wood frame."
+    },
+    {
+      "id": 118,
+      "name": "Modern Wood-Trim Sofa",
+      "cat": "living",
+      "tag": "new",
+      "image": "/images/products/living/modern-wood-trim-sofa.jpg",
+      "description": "A contemporary sofa with exposed solid-wood arm trim and channel-tufted cushions, available as a single sofa or matching set."
+    },
+    {
+      "id": 119,
+      "name": "Modern L-Shape Sectional",
+      "cat": "living",
+      "tag": null,
+      "image": "/images/products/living/modern-sectional-sofa.jpg",
+      "description": "An L-shape sectional sofa with a solid wood frame and box cushions, built for open-plan living rooms."
+    },
+    {
+      "id": 120,
+      "name": "Round Vanity Mirror with Shelf",
+      "cat": "decor",
+      "tag": null,
+      "image": "/images/products/decor/round-vanity-mirror.jpg",
+      "description": "A round mirror set into a teak shelf frame, sized for a vanity or bathroom sink area."
+    },
+    {
+      "id": 121,
+      "name": "Arched Floor Mirror",
+      "cat": "decor",
+      "tag": "new",
+      "image": "/images/products/decor/arch-floor-mirror.jpg",
+      "description": "A freestanding arched floor mirror in a solid teak frame, tall enough for a full-length view."
+    },
+    {
+      "id": 122,
+      "name": "Carved Wood Wall Mirror",
+      "cat": "decor",
+      "tag": null,
+      "image": "/images/products/decor/carved-wall-mirror.jpg",
+      "description": "A rectangular wall mirror in a deeply carved wood frame, built as a statement piece for an entryway or living room."
+    },
+    {
+      "id": 123,
+      "name": "Teardrop Wall Mirror",
+      "cat": "decor",
+      "tag": null,
+      "image": "/images/products/decor/teardrop-mirror.jpg",
+      "description": "A sculptural teardrop-shaped mirror in a solid wood frame, a distinctive alternative to a standard round or square mirror."
+    },
+    {
+      "id": 124,
+      "name": "Rectangular Carved Wall Mirror",
+      "cat": "decor",
+      "tag": null,
+      "image": "/images/products/decor/rect-wall-mirror.jpg",
+      "description": "A rectangular wall mirror with an intricately carved wood border, sized for above a console or bed."
+    },
+    {
+      "id": 125,
+      "name": "Coat Rack & Console Set",
+      "cat": "decor",
+      "tag": null,
+      "image": "/images/products/decor/coat-rack-console.jpg",
+      "description": "A freestanding coat rack paired with a console table and mirror, built for a welcoming entryway."
+    },
+    {
+      "id": 126,
+      "name": "Carved Oval Side Table",
+      "cat": "decor",
+      "tag": null,
+      "image": "/images/products/decor/oval-side-table.jpg",
+      "description": "An oval side table on carved cabriole legs, in a classic style suited to a living room or bedside."
+    },
+    {
+      "id": 127,
+      "name": "Round Wood Side Table",
+      "cat": "decor",
+      "tag": null,
+      "image": "/images/products/decor/round-side-table.jpg",
+      "description": "A simple round side table in solid wood, sized to sit beside a sofa or armchair."
+    },
+    {
+      "id": 128,
+      "name": "Stacking Wood Serving Trays",
+      "cat": "decor",
+      "tag": null,
+      "image": "/images/products/decor/serving-tray-set.jpg",
+      "description": "A set of solid wood serving trays with cut-out handles, useful for coffee tables, ottomans or serving guests."
+    },
+    {
+      "id": 129,
+      "name": "Hexagon Wall Planter Set",
+      "cat": "decor",
+      "tag": null,
+      "image": "/images/products/decor/hex-wall-planters.jpg",
+      "description": "A set of hexagonal wall-mounted planters in a mixed wood and metal finish, for a living wall of small plants."
+    },
+    {
+      "id": 130,
+      "name": "Wardrobe with Dresser & Mirror Set",
+      "cat": "bedroom",
+      "tag": "bestseller",
+      "image": "/images/products/bedroom/wardrobe-mirror-set.jpg",
+      "description": "A matching bedroom set with a mirrored wardrobe, dresser and nightstand, all in a warm teak finish."
+    },
+    {
+      "id": 131,
+      "name": "Modern Wardrobe with Gold Trim",
+      "cat": "bedroom",
+      "tag": "new",
+      "image": "/images/products/bedroom/modern-wardrobe-gold-trim.jpg",
+      "description": "A contemporary wardrobe combining light and dark wood tones with brass hardware and open display shelving."
+    },
+    {
+      "id": 132,
+      "name": "Classic 3-Door Panel Wardrobe",
+      "cat": "bedroom",
+      "tag": null,
+      "image": "/images/products/bedroom/classic-panel-wardrobe.jpg",
+      "description": "A classic three-door panel wardrobe in solid teak, with a traditional crown moulding top."
+    },
+    {
+      "id": 133,
+      "name": "Fluted Wardrobe with Drawers",
+      "cat": "bedroom",
+      "tag": null,
+      "image": "/images/products/bedroom/fluted-wardrobe-drawers.jpg",
+      "description": "A wardrobe with fluted door panels and a bank of drawers built into the side, in a warm walnut finish."
+    },
+    {
+      "id": 134,
+      "name": "Carved Medallion Wardrobe",
+      "cat": "bedroom",
+      "tag": null,
+      "image": "/images/products/bedroom/carved-medallion-wardrobe.jpg",
+      "description": "A dark wood wardrobe with hand-carved medallion door panels, for a traditional bedroom."
+    },
+    {
+      "id": 135,
+      "name": "Arched Wardrobe with Glass Panel",
+      "cat": "bedroom",
+      "tag": null,
+      "image": "/images/products/bedroom/arched-wardrobe-glass.jpg",
+      "description": "A wardrobe with an arched glass display panel and integrated lighting, alongside solid door storage."
+    },
+    {
+      "id": 136,
+      "name": "Wardrobe & Dressing Table Combo",
+      "cat": "bedroom",
+      "tag": null,
+      "image": "/images/products/bedroom/wardrobe-dressing-table.jpg",
+      "description": "A combined wardrobe and dressing table unit with a fold-out mirror and a matching stool."
+    },
+    {
+      "id": 137,
+      "name": "Sunburst Upholstered Bed",
+      "cat": "bedroom",
+      "tag": "new",
+      "image": "/images/products/bedroom/sunburst-headboard-bed.jpg",
+      "description": "A platform bed with a fan-pleated upholstered headboard set into a solid wood frame."
+    },
+    {
+      "id": 138,
+      "name": "Geometric Inlay Bed",
+      "cat": "bedroom",
+      "tag": null,
+      "image": "/images/products/bedroom/geometric-inlay-bed.jpg",
+      "description": "A bed frame with a geometric wood-inlay headboard and matching brass-trimmed nightstands."
+    },
+    {
+      "id": 139,
+      "name": "Storage Bed & Nightstand Set",
+      "cat": "bedroom",
+      "tag": null,
+      "image": "/images/products/bedroom/storage-bed-nightstand-set.jpg",
+      "description": "A bed frame with a built-in storage drawer at the base and a gold-trimmed headboard, shown with its matching nightstand."
+    },
+    {
+      "id": 140,
+      "name": "Channel-Tufted Upholstered Bed",
+      "cat": "bedroom",
+      "tag": "bestseller",
+      "image": "/images/products/bedroom/channel-tufted-bed.jpg",
+      "description": "A bed with a channel-tufted upholstered headboard framed in solid wood, and a fluted wood base panel."
+    },
+    {
+      "id": 141,
+      "name": "Upholstered Panel Bed",
+      "cat": "bedroom",
+      "tag": null,
+      "image": "/images/products/bedroom/upholstered-bed-cream.jpg",
+      "description": "A bed frame with a wide upholstered headboard and a fluted solid-wood base, in a soft cream fabric."
+    },
+    {
+      "id": 142,
+      "name": "Bed, Nightstand & Mirror Set",
+      "cat": "bedroom",
+      "tag": null,
+      "image": "/images/products/bedroom/slat-mirror-bed-set.jpg",
+      "description": "A geometric wood-panel bed shown with its matching nightstand and wall mirror."
+    },
+    {
+      "id": 143,
+      "name": "Four-Poster Canopy Bed",
+      "cat": "bedroom",
+      "tag": null,
+      "image": "/images/products/bedroom/canopy-bed-white.jpg",
+      "description": "A traditional four-poster canopy bed in solid wood, ready to be dressed with drapes and a canopy of your choice."
+    },
+    {
+      "id": 144,
+      "name": "Rattan Four-Poster Bed",
+      "cat": "bedroom",
+      "tag": null,
+      "image": "/images/products/bedroom/rattan-canopy-bed.jpg",
+      "description": "A four-poster bed with woven rattan headboard and footboard panels set into a solid wood frame."
+    },
+    {
+      "id": 145,
+      "name": "Dressing Mirror & Chest of Drawers",
+      "cat": "bedroom",
+      "tag": null,
+      "image": "/images/products/bedroom/dressing-mirror-drawers.jpg",
+      "description": "A freestanding dressing mirror shown with a matching chest of drawers, both in a warm teak finish."
+    },
+    {
+      "id": 146,
+      "name": "Oval Dining Table Set",
+      "cat": "dining",
+      "tag": "new",
+      "image": "/images/products/dining/oval-dining-set.jpg",
+      "description": "An oval dining table in solid wood paired with upholstered cream dining chairs, seating six."
+    },
+    {
+      "id": 147,
+      "name": "Dining Table Set with Cabinet",
+      "cat": "dining",
+      "tag": null,
+      "image": "/images/products/dining/dining-set-cabinet.jpg",
+      "description": "A rectangular glass-top dining table with carved-back chairs, shown with a matching display cabinet."
+    },
+    {
+      "id": 148,
+      "name": "Carved Upholstered Dining Chair",
+      "cat": "dining",
+      "tag": null,
+      "image": "/images/products/dining/carved-dining-chair.jpg",
+      "description": "A dining chair with a hand-carved crest rail and button-tufted cream upholstery, on cabriole legs."
+    },
+    {
+      "id": 149,
+      "name": "Light Wood Kitchen Cabinet Set",
+      "cat": "kitchen",
+      "tag": null,
+      "image": "/images/products/kitchen/light-wood-kitchen-cabinets.jpg",
+      "description": "A kitchen cabinet run in a light wood finish with glass-front uppers, built around your counter layout."
+    },
+    {
+      "id": 150,
+      "name": "Dark Cherry Kitchen Cabinets",
+      "cat": "kitchen",
+      "tag": null,
+      "image": "/images/products/kitchen/dark-cherry-kitchen-cabinets.jpg",
+      "description": "A kitchen cabinet set in a dark cherry finish with brushed hardware, built to order for your kitchen's layout."
+    },
+    {
+      "id": 151,
+      "name": "Slatted Tall Shoe Cabinet",
+      "cat": "storage",
+      "tag": null,
+      "image": "/images/products/storage/slatted-shoe-cabinet.jpg",
+      "description": "A tall slatted-door shoe cabinet that keeps footwear out of sight while letting air circulate."
+    },
+    {
+      "id": 152,
+      "name": "Angled Ladder Shoe Rack",
+      "cat": "storage",
+      "tag": null,
+      "image": "/images/products/storage/ladder-shoe-rack.jpg",
+      "description": "An open-tier shoe rack on an angled ladder frame, sized for an entryway or closet."
+    },
+    {
+      "id": 153,
+      "name": "Slim Tall Display Bookcase",
+      "cat": "storage",
+      "tag": null,
+      "image": "/images/products/storage/slim-display-bookcase.jpg",
+      "description": "A slim, tall open bookcase with a drawer at the base, suited to narrow hallways and corners."
+    },
+    {
+      "id": 154,
+      "name": "Tall Lit Bar Cabinet",
+      "cat": "bar",
+      "tag": "new",
+      "image": "/images/products/bar/lit-bar-cabinet-tall.jpg",
+      "description": "A tall glass-shelved bar cabinet with built-in LED lighting, sized to display bottles and glassware."
+    },
+    {
+      "id": 155,
+      "name": "Illuminated Wine & Spirits Cabinet",
+      "cat": "bar",
+      "tag": null,
+      "image": "/images/products/bar/lit-wine-cabinet.jpg",
+      "description": "A glass-front cabinet with internal lighting and glass shelving, built to display a wine and spirits collection."
+    },
+    {
+      "id": 156,
+      "name": "Diamond Freestanding Wine Rack",
+      "cat": "bar",
+      "tag": null,
+      "image": "/images/products/bar/diamond-wine-rack.jpg",
+      "description": "A freestanding wine rack built from crossed solid-wood strips in a diamond lattice, holding a dozen-plus bottles."
+    },
+    {
+      "id": 157,
+      "name": "Wall-Mounted Wine Rack",
+      "cat": "bar",
+      "tag": null,
+      "image": "/images/products/bar/wall-wine-rack.jpg",
+      "description": "A slim wall-mounted wine rack with angled cubbies, built to fit a narrow kitchen or bar wall."
+    },
+    {
+      "id": 158,
+      "name": "Swivel Bar Stool Pair",
+      "cat": "bar",
+      "tag": "bestseller",
+      "image": "/images/products/bar/swivel-bar-stool-pair.jpg",
+      "description": "A pair of swivel bar stools with padded backrests and a solid wood frame, shown at a kitchen counter."
+    },
+    {
+      "id": 159,
+      "name": "Outdoor Counter Stools",
+      "cat": "bar",
+      "tag": null,
+      "image": "/images/products/bar/outdoor-bar-stools.jpg",
+      "description": "A pair of solid wood counter stools with cushioned seats, suited to an outdoor bar or kitchen island."
+    },
+    {
+      "id": 160,
+      "name": "Teak Outdoor Loveseat",
+      "cat": "outdoor",
+      "tag": null,
+      "image": "/images/products/outdoor/teak-outdoor-loveseat.jpg",
+      "description": "A slatted teak loveseat built for outdoor use, cushioned for comfortable garden or patio seating."
+    },
+    {
+      "id": 161,
+      "name": "Hanging Porch Swing Sofa",
+      "cat": "outdoor",
+      "tag": "new",
+      "image": "/images/products/outdoor/hanging-porch-swing.jpg",
+      "description": "A three-seat hanging porch swing on a solid wood A-frame, cushioned and ready to hang on your porch or patio."
+    }
+  ]
+}

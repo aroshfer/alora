@@ -8,7 +8,7 @@ import NotFound from "./NotFound";
 
 export default function CategoryPage() {
   const { categoryId } = useParams();
-  const { addToCart, wishlist, toggleWish } = useAppContext();
+  const { wishlist, toggleWish } = useAppContext();
 
   const category = CATEGORIES.find((c) => c.id === categoryId);
   const products = useMemo(() => PRODUCTS.filter((p) => p.cat === categoryId), [categoryId]);
@@ -21,7 +21,6 @@ export default function CategoryPage() {
       title={category.name}
       products={products}
       layout="grid"
-      onAdd={addToCart}
       wishlist={wishlist}
       toggleWish={toggleWish}
       showViewAll={false}

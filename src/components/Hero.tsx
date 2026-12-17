@@ -1,6 +1,12 @@
 import { Link } from "react-router-dom";
-import { Sparkles, ChevronRight } from "lucide-react";
+import { ChevronRight } from "lucide-react";
 import { HERO_SLIDES } from "../data/content";
+
+const IMAGES = [
+  "/images/hero/modern-wood-trim-sofa.jpg",
+  "/images/hero/channel-tufted-bed.jpg",
+  "/images/hero/oval-dining-set.jpg",
+];
 
 interface HeroProps {
   slide: number;
@@ -9,21 +15,37 @@ interface HeroProps {
 
 export default function Hero({ slide, setSlide }: HeroProps) {
   const data = HERO_SLIDES[slide];
+  const cta = (
+    <>
+      {data.cta} <ChevronRight size={15} />
+    </>
+  );
 
   return (
     <section className="hero" id="top">
+      <img className="hero-media" src={IMAGES[slide % IMAGES.length]} alt="" />
       <div className="hero-inner">
         <div>
           <span className="hero-eyebrow">{data.eyebrow}</span>
           <h1>{data.title}</h1>
           <p>{data.sub}</p>
-          <div style={{ display: "flex", gap: 14, flexWrap: "wrap" }}>
-            <Link to="/shop" className="btn btn-primary">
-              {data.cta} <ChevronRight size={15} />
-            </Link>
-            <Link to="/" className="btn btn-ghost">
+          <div className="hero-actions">
+            {data.href ? (
+              <a href={data.href} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+                {cta}
+              </a>
+            ) : (
+              <Link to="/shop" className="btn btn-primary">
+                {cta}
+              </Link>
+            )}
+            <button
+              type="button"
+              className="btn btn-ghost"
+              onClick={() => document.getElementById("story")?.scrollIntoView({ behavior: "smooth" })}
+            >
               Our Story
-            </Link>
+            </button>
           </div>
           <div className="hero-dots">
             {HERO_SLIDES.map((_, i) => (
@@ -35,11 +57,6 @@ export default function Hero({ slide, setSlide }: HeroProps) {
               />
             ))}
           </div>
-        </div>
-        <div className="hero-visual">
-          <div className="hero-ring" style={{ inset: "-2%" }} />
-          <div className="hero-blob" />
-          <Sparkles className="center-icon" strokeWidth={1.2} />
         </div>
       </div>
     </section>

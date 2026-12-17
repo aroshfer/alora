@@ -6,12 +6,8 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const dbFile = path.join(__dirname, "..", "data", "db.json");
 
 const defaultData = {
-  // Users never store a raw password — only passwordHash (bcrypt).
-  // paymentMethods never store a card number or CVV — only a token +
-  // display metadata (brand/last4/expiry) produced by client-side
-  // "tokenization" (see src/utils/cardBrand.js on the frontend).
+  // Users never store a raw password, only passwordHash (bcrypt).
   users: [],
-  orders: [],
 };
 
 export const db = await JSONFilePreset(dbFile, defaultData);

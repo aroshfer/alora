@@ -1,11 +1,13 @@
-import { INGREDIENTS } from "../data/categories";
+import { MATERIALS } from "../data/categories";
 
-export default function IngredientTicker() {
+export default function MaterialsTicker() {
   return (
     <div className="ticker">
       <div className="ticker-track">
-        {[...Array(2)].flatMap((_, loop) =>
-          INGREDIENTS.map((word, i) => <span key={`${loop}-${i}`}>{word}</span>)
+        {[...Array(6)].flatMap((_, loop) =>
+          MATERIALS.map((word, i) => (
+            <span key={`${loop}-${i}`}>{word}</span>
+          ))
         )}
       </div>
     </div>

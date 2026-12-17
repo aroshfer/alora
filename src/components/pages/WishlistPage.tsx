@@ -3,7 +3,7 @@ import { PRODUCTS } from "../../data/products";
 import { useAppContext } from "../../context/AppContext";
 
 export default function WishlistPage() {
-  const { wishlist, addToCart, toggleWish } = useAppContext();
+  const { wishlist, toggleWish } = useAppContext();
   const products = PRODUCTS.filter((p) => wishlist.includes(p.id));
 
   return (
@@ -12,7 +12,6 @@ export default function WishlistPage() {
       title="Your Wishlist"
       products={products}
       layout="grid"
-      onAdd={addToCart}
       wishlist={wishlist}
       toggleWish={toggleWish}
       showViewAll={false}

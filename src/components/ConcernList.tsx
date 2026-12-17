@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { CONCERNS } from "../data/categories";
+import { STYLES } from "../data/categories";
 
 export default function ConcernList() {
   return (
@@ -7,11 +7,12 @@ export default function ConcernList() {
       <div className="section-head">
         <div>
           <span className="eyebrow">Personalised</span>
-          <h2>Shop by Skin Concern</h2>
+          <h2>Shop by Style</h2>
         </div>
       </div>
+
       <div className="concern-row">
-        {CONCERNS.map((c) => (
+        {STYLES.map((c) => (
           <Link to="/shop" className="concern-pill" key={c}>
             {c}
           </Link>

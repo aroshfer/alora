@@ -1,12 +1,12 @@
-# alora
+# rio
 
-Perfect. **Your `alora` project is completely connected to GitHub and clean.** ✅
+Perfect. **Your `rio` project is completely connected to GitHub and clean.** ✅
 
 Your output confirms:
 
 ```text
 Branch:        main
-Remote:        git@github.com:aroshfer/alora.git
+Remote:        git@github.com:aroshfer/rio.git
 GitHub SSH:    working
 Status:        clean
 Sync:          up to date
@@ -19,14 +19,14 @@ Your Mac
    │
    │ Git
    ▼
-alora project
+rio project
    │
    │ SSH
    ▼
 GitHub
    │
    ▼
-aroshfer/alora
+aroshfer/rio
 ```
 
 ## What you should do now
@@ -79,12 +79,12 @@ Then make your changes.
 
 Your repository is:
 
-**`aroshfer/alora`**
+**`aroshfer/rio`**
 
 And your remote is correctly configured to use SSH:
 
 ```text
-git@github.com:aroshfer/alora.git
+git@github.com:aroshfer/rio.git
 ```
 
 So **GitHub authentication, SSH, repository initialization, remote connection, branch, and working tree are all correctly configured.** 🎯

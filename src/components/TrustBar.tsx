@@ -1,27 +1,22 @@
-import { BadgeCheck, Truck, Headphones } from "lucide-react";
+import { BadgeCheck, Truck, Headphones, Ruler } from "lucide-react";
+
+const ITEMS = [
+  { icon: BadgeCheck, label: "Solid Teak & Mahogany" },
+  { icon: Truck, label: "Islandwide Delivery & Assembly" },
+  { icon: Headphones, label: "Real Human Support" },
+  { icon: Ruler, label: "Custom Orders Welcome" },
+];
 
 export default function TrustBar() {
-  const items = [
-    { icon: BadgeCheck, label: "Genuine Brands Only" },
-    { icon: Truck, label: "Islandwide Delivery" },
-    { icon: Headphones, label: "Real Human Support" },
-    { icon: BadgeCheck, label: "Easy 3x Instalments" },
-  ];
-
   return (
     <div className="trust-bar">
-      <div className="trust-track">
-        {[...Array(2)].flatMap((_, loop) =>
-          items.map((item, i) => {
-            const Icon = item.icon;
-            return (
-              <span key={`${loop}-${i}`}>
-                <Icon size={13} /> {item.label}
-              </span>
-            );
-          })
-        )}
-      </div>
+      <ul>
+        {ITEMS.map(({ icon: Icon, label }) => (
+          <li key={label}>
+            <Icon size={13} /> {label}
+          </li>
+        ))}
+      </ul>
     </div>
   );
 }

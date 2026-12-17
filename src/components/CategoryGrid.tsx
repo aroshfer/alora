@@ -1,9 +1,15 @@
 import { Link } from "react-router-dom";
 import { CATEGORIES } from "../data/categories";
+import { PRODUCTS } from "../data/products";
+
+const TILES = CATEGORIES.map((c) => ({
+  ...c,
+  image: PRODUCTS.find((p) => p.cat === c.id && p.image)?.image?.replace("w=1000&h=750", "w=400&h=300"),
+}));
 
 export default function CategoryGrid() {
   return (
-    <section className="section wrap" style={{ paddingTop: 0 }}>
+    <section className="section wrap">
       <div className="section-head">
         <div>
           <span className="eyebrow">Browse</span>
@@ -11,17 +17,14 @@ export default function CategoryGrid() {
         </div>
       </div>
       <div className="cat-grid">
-        {CATEGORIES.map((c) => {
-          const Icon = c.icon;
-          return (
-            <Link to={`/category/${c.id}`} className="cat-tile" key={c.id}>
-              <div className="cat-circle">
-                <Icon strokeWidth={1.5} />
-              </div>
-              <span>{c.name}</span>
-            </Link>
-          );
-        })}
+        {TILES.map(({ id, name, image, icon: Icon }) => (
+          <Link to={`/category/${id}`} className="cat-tile" key={id}>
+            <div className="cat-img">
+              {image ? <img src={image} alt="" loading="lazy" decoding="async" /> : <Icon size={32} />}
+            </div>
+            {name}
+          </Link>
+        ))}
       </div>
     </section>
   );
