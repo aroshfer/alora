@@ -1,14 +1,26 @@
-import { cp, mkdir, readdir } from "node:fs/promises";
+import { cp, mkdir, readdir, stat } from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
 
 const SRC = "public/images/products";
 const BACKUP = "images-backup";
-const W = 1200;
-const H = 900;
+const W = 1000;
+const H = 750;
 const MAX_CUT = 0.25; // never crop away more than 25% of a photo
 const DARK = 45; // 0-255, pixels below this count as black
 const COVERAGE = 0.9; // share of black pixels that makes a line a black bar
+
+const scriptTime = (await stat(new URL(import.meta.url))).mtimeMs;
+
+// true when the output already exists and is newer than both the original and this script
+const isDone = async (input, output) => {
+  try {
+    const [i, o] = await Promise.all([stat(input), stat(output)]);
+    return o.mtimeMs > i.mtimeMs && o.mtimeMs > scriptTime;
+  } catch {
+    return false;
+  }
+};
 
 // finds the area left after removing black bars from all four edges
 function contentBox(data, width, height) {
@@ -42,9 +54,14 @@ function contentBox(data, width, height) {
 await cp(SRC, BACKUP, { recursive: true, force: false });
 
 const files = await readdir(BACKUP, { recursive: true });
+let done = 0;
 
 for (const file of files.filter((f) => /\.jpe?g$/i.test(f))) {
-  const source = await sharp(path.join(BACKUP, file)).rotate().toBuffer();
+  const input = path.join(BACKUP, file);
+  const output = path.join(SRC, file);
+  if (await isDone(input, output)) continue;
+
+  const source = await sharp(input).rotate().toBuffer();
   const raw = await sharp(source).greyscale().raw().toBuffer({ resolveWithObject: true });
   let box = contentBox(raw.data, raw.info.width, raw.info.height);
 
@@ -69,9 +86,9 @@ for (const file of files.filter((f) => /\.jpe?g$/i.test(f))) {
     image = sharp(back).composite([{ input: front }]);
   }
 
-  const output = path.join(SRC, file);
   await mkdir(path.dirname(output), { recursive: true });
-  await image.jpeg({ quality: 88 }).toFile(output);
+  await image.jpeg({ quality: 80, mozjpeg: true }).toFile(output);
+  done++;
 }
 
-console.log("Done. Originals are in images-backup/");
+console.log(`Done. ${done} photo(s) processed. Originals are in images-backup/`);

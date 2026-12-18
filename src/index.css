@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Montserrat:wght@300;400;500;600&display=swap');
-
 :root {
   --bg: #fbf9f5;
   --surface: #fff;
@@ -17,5 +15,5 @@ html { scroll-behavior: smooth; overflow-x: hidden; }
 body { min-height: 100vh; background: var(--bg); color: var(--ink); -webkit-font-smoothing: antialiased; }
 ::selection { background: var(--gold); color: #fff; }
 
-.rio .card-media .prod-photo,
-.rio .pd-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.alora .card-media .prod-photo,
+.alora .pd-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
